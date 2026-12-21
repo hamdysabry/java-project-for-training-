@@ -17,5 +17,7 @@ public class App {
    System.out.println("Account balance after deposit: " + savingAccount.getBalance());
    savingAccount.withdraw(200.0);
     System.out.println("Account balance after withdrawal: " + savingAccount.getBalance());
+    savingAccount.addIntrest();
+    System.out.println("Account balance after adding interest: " + savingAccount.getBalance());
  }
 }
