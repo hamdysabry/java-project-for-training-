@@ -1,3 +1,5 @@
+import encapsulation.BankAccount;
+
 public class App {
     public static void main(String[] args) throws Exception {
        BankAccount account = new BankAccount("Hamdy", 1000.0);
