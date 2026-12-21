@@ -1,6 +1,8 @@
 package Polymorphism;
 
-public class CreditCard extends Payment {
+import Abstraction.PaymentMethod;
+
+public class CreditCard extends Payment implements PaymentMethod {
     @Override
     public void pay(double amount) {
         System.out.println("Processing credit card payment of: " + amount);

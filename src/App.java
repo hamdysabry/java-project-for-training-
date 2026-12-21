@@ -1,3 +1,4 @@
+import Abstraction.PaymentMethod;
 import Inheritance.savingAccount;
 import Polymorphism.Cash;
 import Polymorphism.CreditCard;
@@ -24,9 +25,9 @@ public class App {
 //     savingAccount.addIntrest();
 //     System.out.println("Account balance after adding interest: " + savingAccount.getBalance());
  
-Payment payment1 = new CreditCard();
-Payment payment2 = new PayPal();
-Payment payment3 = new Cash();
+PaymentMethod payment1 = new CreditCard();
+PaymentMethod payment2 = new PayPal();
+PaymentMethod payment3 = new Cash();
 
 payment1.pay(100.0);
 payment2.pay(200.0);
@@ -35,5 +36,5 @@ payment3.pay(50.0);
 CreditCard creditCard = new CreditCard();
 creditCard.pay(300.0, 3); // Using the overloaded method for CreditCard
 
-}
+  }
 }
